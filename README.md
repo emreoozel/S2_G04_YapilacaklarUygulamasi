@@ -2,7 +2,7 @@
 
 MBP 207 Görsel Programlama dersi dönem sonu projesi (S2_G04).
 
-![Odak sayfası](gorseller/03_odak.png)
+![Odak sayfası](docs/gorseller/03_odak.png)
 
 ## Grup Üyeleri
 
@@ -22,13 +22,13 @@ Ekran görüntülerini örnek görevler ekleyerek aldık.
 
 ### Giriş ve Kayıt
 
-![Giriş](gorseller/01_giris.png) ![Kayıt](gorseller/02_kayit.png)
+![Giriş](docs/gorseller/01_giris.png) ![Kayıt](docs/gorseller/02_kayit.png)
 
 Uygulama açılınca giriş ekranı geliyor. Hesabı olmayan kişi "Kayıt ol"a basıp ad soyad, kullanıcı adı ve şifresini yazarak kayıt olabiliyor. Kullanıcı adı en az 3, şifre en az 4 karakter olmalı. Aynı kullanıcı adıyla ikinci bir hesap açılamıyor, şifre yanlışsa da hata mesajı çıkıyor.
 
 ### Odak Sayfası
 
-![Odak sayfası](gorseller/03_odak.png)
+![Odak sayfası](docs/gorseller/03_odak.png)
 
 Giriş yapınca ilk bu sayfa açılıyor. Üstteki yarım daire şeklindeki takvimin ortasında bugün var, iki yanında da 4 gün öncesi ve 4 gün sonrası görünüyor. Görevler son tarihlerine göre bu günlerin altına simge olarak yerleşiyor. Yeşil tik tamamlanan, kırmızı ünlem geciken, zil hatırlatıcısı olan, sarı saat de bekleyen görevleri gösteriyor.
 
@@ -36,7 +36,7 @@ Ortada sırası gelen görev büyük olarak yazıyor. Buradan görevi tamamlayab
 
 ### Görevler
 
-![Görevler](gorseller/05_gorevler.png)
+![Görevler](docs/gorseller/05_gorevler.png)
 
 Bütün görevler bu sayfada listeleniyor. Sağdaki formdan yeni görev eklenebiliyor, listeden seçilen görev de güncellenip silinebiliyor. Görevin solundaki yuvarlağa tıklayınca görev tamamlanıyor, bir daha tıklayınca geri alınıyor.
 
@@ -44,33 +44,39 @@ Tekrarlı görevler (günlük, haftalık, aylık) tamamlanınca bitmiyor, bir so
 
 ### Görev Detayı
 
-![Görev detayı](gorseller/06_gorev_detay.png)
+![Görev detayı](docs/gorseller/06_gorev_detay.png)
 
 Bir göreve çift tıklayınca bu pencere açılıyor. Görevin bütün bilgileri ve hatırlatıcıları burada görünüyor, görev buradan da tamamlanabiliyor.
 
 ### Hatırlatıcılar
 
-![Hatırlatıcılar](gorseller/07_hatirlaticilar.png)
+![Hatırlatıcılar](docs/gorseller/07_hatirlaticilar.png)
 
 Görevlere tarih ve saat vererek hatırlatıcı eklenebiliyor. Hatırlatıcılar bugün, yaklaşan, geçmiş ve kapalı diye ayrılıyor. Uygulama açıkken her dakika kontrol ediliyor ve zamanı gelen hatırlatıcı ekrana mesaj olarak geliyor. Saat SS:DD şeklinde yazılmalı, yanlış yazılırsa uyarı çıkıyor.
 
 ### Kategoriler
 
-![Kategoriler](gorseller/08_kategoriler.png)
+![Kategoriler](docs/gorseller/08_kategoriler.png)
 
 Okul, İş, Ev ve Kişisel kategorileri ilk açılışta hazır geliyor. Yeni kategori eklenirken rengi de seçilebiliyor. Her kategoride kaç görev olduğu ve yüzde kaçının bittiği görünüyor. Aynı isimde iki kategori olamıyor, içinde görev olan bir kategori de silinemiyor.
 
 ### İstatistik
 
-![İstatistik](gorseller/09_istatistik.png)
+![İstatistik](docs/gorseller/09_istatistik.png)
 
 Bu sayfada toplam, tamamlanan, bekleyen ve geciken görev sayıları, genel ilerleme yüzdesi, kategorilere ve önceliğe göre görev sayıları ve geciken görevler var.
 
 ### Koyu Mod
 
-![Koyu mod](gorseller/04_odak_koyu.png)
+![Koyu mod](docs/gorseller/04_odak_koyu.png)
 
 Sol menünün altındaki düğmeyle açık ve koyu tema arasında geçiş yapılabiliyor. Çıkış düğmesine basınca tekrar giriş ekranına dönülüyor.
+
+## Klasör Yapısı
+
+- app: uygulamanın bütün Python dosyaları (main.py, sınıflar, VeriTabani sınıfı ve ekranlar)
+- database: veritabani.sql dosyası. Uygulama ilk açıldığında yapilacaklar.db dosyası da buraya oluşuyor.
+- docs: ER diyagramı (diyagram.png ve draw.io ile açılabilen diagram.drawio) ve README'deki ekran görüntüleri
 
 ## Kurulum ve Çalıştırma
 
@@ -80,16 +86,16 @@ PyCharm ile çalıştırmak için:
 
 1. Proje klasörünü PyCharm'da açın.
 2. requirements.txt dosyasını açınca üstte çıkan "Install requirements" yazısına tıklayın ya da terminale `pip install -r requirements.txt` yazın.
-3. main.py dosyasını açıp çalıştırın.
+3. app klasöründeki main.py dosyasını açıp çalıştırın.
 
 Komut satırından:
 
 ```
 pip install -r requirements.txt
-python main.py
+python app/main.py
 ```
 
-İlk çalıştırmada yapilacaklar.db dosyası kendiliğinden oluşuyor. Önce "Kayıt ol" ile bir hesap açıp sonra giriş yapabilirsiniz.
+İlk çalıştırmada database klasöründe yapilacaklar.db dosyası kendiliğinden oluşuyor. Önce "Kayıt ol" ile bir hesap açıp sonra giriş yapabilirsiniz.
 
 ## Kullanılan GUI Modülü
 
@@ -97,14 +103,18 @@ Arayüzü CustomTkinter ile yaptık. Odak sayfasındaki takvim ve giriş ekranı
 
 ## Veri Tabanı
 
-Veri tabanı olarak SQLite kullandık. Bütün sorgular VeriTabani sınıfında (veritabani.py) yazılı. 4 tablo var:
+Veri tabanı olarak SQLite kullandık. Bütün sorgular VeriTabani sınıfında (app/veritabani.py) yazılı. 4 tablo var:
 
 - kullanicilar: kullanıcı adı, şifre ve ad soyad
 - kategoriler: kategori adı ve rengi
 - gorevler: başlık, açıklama, son tarih, öncelik, durum ve tekrar bilgisi (kullanıcıya ve kategoriye bağlı)
 - hatirlaticilar: tarih, saat, mesaj ve açık/kapalı bilgisi (göreve bağlı)
 
-Tabloları oluşturan komutlar, örnek veriler ve uygulamada kullandığımız sorgular veritabani.sql dosyasında da var.
+![ER diyagramı](docs/diyagram.png)
+
+Bir kullanıcı birden çok görev oluşturabiliyor, bir kategoride birden çok görev olabiliyor, bir görevin de birden çok hatırlatıcısı olabiliyor. Diyagramın düzenlenebilir hali docs/diagram.drawio dosyasında.
+
+Tabloları oluşturan komutlar, örnek veriler ve uygulamada kullandığımız sorgular database/veritabani.sql dosyasında da var.
 
 Projede veri tabanı dışında 6 sınıf daha var: Kullanici, Kategori, Gorev, TekrarliGorev, Hatirlatici ve GorevYoneticisi. TekrarliGorev, Gorev sınıfından kalıtım alıyor ve tamamla() metodunu kendine göre değiştiriyor.
 
