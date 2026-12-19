@@ -130,6 +130,6 @@ Hoca yapay zekâ kullanımına izin verdiği için projede *Claude* kullandık. 
 | SQL (veritabani.sql) | Zorlandığımız kısımlarda ufak destekler aldık. |
 | Örnek veriler | Örnek veri üretmesi için yardım aldık. |
 | ER Diyagramı | AI'a kendi sqlimizi atıp ER diyagramı çizmesini istedik  |
-| Arayüz (main.py, tema.py, pencere_.py, sayfa_.py) | CustomTkinter ekranlarının kodunu ve tasarımını (renkler, odak sayfasındaki takvim) hazırlamakta kullandık. Tasarım için ona örnek bir görsel verdik. |
+| Arayüz | CustomTkinter ekranlarının kodunu ve tasarımını (renkler, odak sayfasındaki takvim) hazırlamakta kullandık. Tasarım için ona örnek bir görsel verdik. |
 | README | Bölümlerin ilk iskeletini ve ekran görüntülerini hazırlattık |
 | Git | Projemiz bittikten sonra GitHub repomuzda bir eksik/hata olup olmadığını kontrol ettirdik. |
