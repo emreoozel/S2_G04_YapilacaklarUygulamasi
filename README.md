@@ -1,7 +1,5 @@
 # Yapılacaklar Uygulaması
 
-MBP 207 Görsel Programlama dersi dönem sonu projesi (S2_G04).
-
 ![Odak sayfası](docs/gorseller/03_odak.png)
 
 ## Grup Üyeleri
@@ -103,12 +101,12 @@ Arayüzü CustomTkinter ile yaptık. Odak sayfasındaki takvim ve giriş ekranı
 
 ## Veri Tabanı
 
-Veri tabanı olarak SQLite kullandık. Bütün sorgular VeriTabani sınıfında (app/veritabani.py) yazılı. 4 tablo var:
+Veri tabanı olarak SQLite kullandık. Bütün sorgular VeriTabani sınıfında yazılı. 4 tablo var:
 
 - kullanicilar: kullanıcı adı, şifre ve ad soyad
 - kategoriler: kategori adı ve rengi
-- gorevler: başlık, açıklama, son tarih, öncelik, durum ve tekrar bilgisi (kullanıcıya ve kategoriye bağlı)
-- hatirlaticilar: tarih, saat, mesaj ve açık/kapalı bilgisi (göreve bağlı)
+- gorevler: başlık, açıklama, son tarih, öncelik, durum ve tekrar bilgisi
+- hatirlaticilar: tarih, saat, mesaj ve açık/kapalı bilgisi 
 
 ![ER diyagramı](docs/diyagram.png)
 
@@ -124,3 +122,14 @@ https://github.com/emreoozel/S2_G04_YapilacaklarUygulamasi
 
 ## Yapay Zekâ Kullanım Beyanı
 
+Hoca yapay zekâ kullanımına izin verdiği için projede *Claude* kullandık. Nerede kullandığımızı aşağıya yazdık.
+
+| Nerede | Ne için kullandık |
+|---|---|
+| Planlama | Görevleri üçümüz arasında günlere bölmek ve dersteki konulara göre hangi yapıyı nerede kullanacağımızı çıkarmak için kullandık. |
+| SQL (veritabani.sql) | Zorlandığımız kısımlarda ufak destekler aldık. |
+| Örnek veriler | Örnek veri üretmesi için yardım aldık. |
+| ER Diyagramı | AI'a kendi sqlimizi atıp ER diyagramı çizmesini istedik  |
+| Arayüz (main.py, tema.py, pencere_.py, sayfa_.py) | CustomTkinter ekranlarının kodunu ve tasarımını (renkler, odak sayfasındaki takvim) hazırlamakta kullandık. Tasarım için ona örnek bir görsel verdik. |
+| README | Bölümlerin ilk iskeletini ve ekran görüntülerini hazırlattık |
+| Git | Projemiz bittikten sonra GitHub repomuzda bir eksik/hata olup olmadığını kontrol ettirdik. |
