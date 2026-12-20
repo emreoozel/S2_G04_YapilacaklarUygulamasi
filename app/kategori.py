@@ -10,10 +10,12 @@ class Kategori:
 
     @ad.setter
     def ad(self, deger):
-        deger = deger.strip()
-        if deger.startswith("i"):
-            deger = "İ" + deger[1:]
-        deger = deger.title()
+        kelimeler = []
+        for kelime in deger.split():
+            ilk = kelime[0].replace("i", "İ").upper()
+            kalan = kelime[1:].replace("I", "ı").replace("İ", "i").lower()
+            kelimeler.append(ilk + kalan)
+        deger = " ".join(kelimeler)
         if deger == "":
             raise Exception("Kategori adı boş olamaz")
         if len(deger) < 2 or len(deger) > 30:

@@ -54,11 +54,14 @@ class GorevYoneticisi:
                     liste.append(gorev)
         return liste
 
+    def harfleri_kucult(self, metin):
+        return metin.replace("İ", "i").replace("I", "i").replace("ı", "i").lower()
+
     def basliga_gore_ara(self, kelime, liste):
-        kelime = kelime.strip().lower()
+        kelime = self.harfleri_kucult(kelime.strip())
         sonuc = []
         for gorev in liste:
-            if kelime in gorev.baslik.lower():
+            if kelime in self.harfleri_kucult(gorev.baslik):
                 sonuc.append(gorev)
         return sonuc
 
